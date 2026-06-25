@@ -1,0 +1,100 @@
+# ⚡ Electricity Data Pipeline Automation
+
+## End-to-End Data Engineering Project | Python | Pandas | ETL Pipeline
+
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-green)
+![ETL](https://img.shields.io/badge/ETL-Pipeline-orange)
+![Data Engineering](https://img.shields.io/badge/Data%20Engineering-Automation-purple)
+
+---
+
+# 📌 Project Overview
+
+In many organizations, analysts spend significant time manually collecting, cleaning, and preparing data before analysis can begin.
+
+This project demonstrates how a Data Engineer can automate that process by building a reusable ETL pipeline that extracts data from multiple sources, transforms it into an analysis-ready format, and loads the processed datasets for downstream analytics.
+
+The pipeline processes electricity sales and capability datasets, reducing manual effort while improving consistency, scalability, and reliability.
+
+---
+
+# 🎯 Business Problem
+
+Analysts manually retrieve and clean electricity sales and capability data every reporting cycle.
+
+Challenges include:
+
+- Manual CSV and JSON processing
+- Repetitive data cleaning tasks
+- Inconsistent transformations
+- Increased risk of human error
+- Slow reporting workflows
+
+---
+
+# 💡 Solution
+
+Designed and implemented an automated ETL pipeline using Python and Pandas that:
+
+✅ Extracts data from CSV and nested JSON sources
+
+✅ Cleans and standardizes raw datasets
+
+✅ Applies business transformations
+
+✅ Produces analytics-ready outputs
+
+✅ Supports repeatable and scalable execution
+
+---
+
+# 🏗️ Pipeline Architecture
+
+Raw Data Sources
+│
+├── Electricity Sales CSV
+│
+└── Electricity Capability JSON
+        │
+        ▼
+┌──────────────────────┐
+│      EXTRACT         │
+└──────────────────────┘
+        │
+        ▼
+┌──────────────────────┐
+│     TRANSFORM        │
+│ • Data Cleaning      │
+│ • Filtering          │
+│ • Standardization    │
+│ • Feature Creation   │
+└──────────────────────┘
+        │
+        ▼
+┌──────────────────────┐
+│       LOAD           │
+│ CSV + Parquet Output │
+└──────────────────────┘
+        │
+        ▼
+Analytics & Reporting
+
+---
+
+# 🔄 ETL Workflow
+
+## Extract
+
+The pipeline ingests:
+
+- CSV datasets
+- Nested JSON datasets
+
+using reusable extraction functions.
+
+### Functions
+
+```python
+extract_tabular_data()
+extract_json_data()
